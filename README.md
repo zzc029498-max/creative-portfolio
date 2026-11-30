@@ -1,4 +1,4 @@
-# Yutang Jiang — Creative & AI Design Portfolio
+# Creative & AI Design Portfolio
 
 Barcelona, Spain · AI-assisted visual development, motion design and digital content.
 
